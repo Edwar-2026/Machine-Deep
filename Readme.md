@@ -1,3 +1,16 @@
+## Producto 2
+
+La Línea base (Ridge) obtiene el mejor desempeño en la predicción de Exam_Score (RMSE en validación cruzada de 1.8813 ± 0.3131; en prueba RMSE de 2.3015 y R² de 0.6797), superando a los ensambles de árboles y al Stacking, con Attendance y Hours_Studied como las variables más influyentes por permutación.
+
+- Notebook: [Producto2_Estudio_comparativo.ipynb](Producto2_Estudio_comparativo.ipynb)
+
+- Informe: [Producto2_informe.docx](Producto2_informe.docx)
+
+- Resultados: [resultados_producto2](resultados_producto2)
+
+
+
+
 \## Semana 3
 
 
