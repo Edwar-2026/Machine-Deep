@@ -1,0 +1,20 @@
+,Tipo,% faltantes,Valores distintos
+Hours_Studied,numérica,0.0,41
+Attendance,numérica,0.0,41
+Parental_Involvement,categórica,0.0,3
+Access_to_Resources,categórica,0.0,3
+Extracurricular_Activities,categórica,0.0,2
+Sleep_Hours,numérica,0.0,7
+Previous_Scores,numérica,0.0,51
+Motivation_Level,categórica,0.0,3
+Internet_Access,categórica,0.0,2
+Tutoring_Sessions,numérica,0.0,9
+Family_Income,categórica,0.0,3
+Teacher_Quality,categórica,1.2,3
+School_Type,categórica,0.0,2
+Peer_Influence,categórica,0.0,3
+Physical_Activity,numérica,0.0,7
+Learning_Disabilities,categórica,0.0,2
+Parental_Education_Level,categórica,1.4,3
+Distance_from_Home,categórica,1.0,3
+Gender,categórica,0.0,2
